@@ -1,5 +1,7 @@
 # Mandag
 
+**Lokation:** Gule-lokale, SDU
+
 **Forberedelse:**
 - Opsætning af repository
 
@@ -17,6 +19,8 @@
 - Alle var tilstede.
 
 # Fredag
+
+**Lokation:** Grupperum, SDU
 
 **Forberedelse:**
 - Kig på kildekoden på GitHub (prøv at lav nogle ændringer).
