@@ -1,0 +1,22 @@
+# Mandag
+
+**Resume:**
+- Vi har forventningsafstemt.
+- Skrevet teamkontrakt.
+- Hurtig gennemgang af GitHub repository.
+- Brainstorming i forhold til spil plot.
+- Alle var tilstede.
+
+# Fredag
+
+**Forberedelse:**
+- Kig på kildekoden på GitHub (prøv at lav nogle ændringer).
+- Overvej plot til spil (Skriv i brainstorm-dokumentet).
+
+**Dagsorden:**
+- Gennemgang af koden og spørgsmål i forhold til GitHub.
+- Brainstorm af plot.
+- Formulering af visionsdokument.
+- Kontakt vejleder og forventningsafstem med ham i forhold til projektet.
+- Projektkoordinering og opdeling af delmål med deadlines.
+- Planlæg uge 40.
