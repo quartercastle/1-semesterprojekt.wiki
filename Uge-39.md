@@ -1,6 +1,6 @@
 # Mandag
 
-**Lokation:** Gule-lokale, SDU.
+**Lokation:** Gule-lokale, SDU???
 
 **Forberedelse:**
 - Opsætning af repository.
