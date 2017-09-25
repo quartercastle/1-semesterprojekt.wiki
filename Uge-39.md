@@ -1,14 +1,14 @@
 # Mandag
 
-**Lokation:** Gule-lokale, SDU
+**Lokation:** Gule-lokale, SDU.
 
 **Forberedelse:**
-- Opsætning af repository
+- Opsætning af repository.
 
 **Dagsorden:**
-- Forventningsafstem
-- Skriv teamkontrakt
-- Gennemgang af GitHub Repository
+- Forventningsafstem.
+- Skriv teamkontrakt.
+- Gennemgang af GitHub Repository.
 - Brainstorming af spil.
 
 **Resume:**
@@ -20,7 +20,7 @@
 
 # Fredag
 
-**Lokation:** Grupperum, SDU
+**Lokation:** Grupperum, SDU.
 
 **Forberedelse:**
 - Kig på kildekoden på GitHub (prøv at lav nogle ændringer).
