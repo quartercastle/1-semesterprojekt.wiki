@@ -29,3 +29,5 @@
 - Kontakt vejleder og forventningsafstem med ham i forhold til projektet.
 - Projektkoordinering og opdeling af delmål med deadlines.
 - Planlæg uge 40.
+
+**Resume:**
