@@ -1,5 +1,14 @@
 # Mandag
 
+**Forberedelse:**
+- Opsætning af repository
+
+**Dagsorden:**
+- Forventningsafstem
+- Skriv teamkontrakt
+- Gennemgang af GitHub Repository
+- Brainstorming af spil.
+
 **Resume:**
 - Vi har forventningsafstemt.
 - Skrevet teamkontrakt.
