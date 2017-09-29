@@ -8,7 +8,7 @@
 
 **Dagsorden:**
 - Skriv kommentarer til metoder(og klasser?). 
-- Få committed fra vores GitHub. 
+- Få committed til GitHub. 
 - Agenda til møde med vejleder. 
 - (?) Lav koden til rummene. 
 - Planlæg fredag. 
