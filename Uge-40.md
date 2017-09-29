@@ -14,6 +14,7 @@
 - Planlæg fredag. 
 
 **Resume:**
+-  
 
 # Fredag
 
