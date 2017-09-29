@@ -36,3 +36,9 @@
 - Øl i fredagsbaren. 🍺 
 
 **Resume:**
+- Gennemgang af basis koden for World of Zuul. 
+- Vi har fundet på et plot.
+- Vi har lavet et visionsdokument.
+- Vi har kontaktet vejlederen. 
+- Vi har lagt planer for mandag i uge 40. 
+- Alle var tilstede. 
