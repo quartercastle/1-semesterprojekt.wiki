@@ -18,7 +18,8 @@
 - committed til GitHub. 
 - Skrevet til vejleder med hvad vi havde tænkt os at tale om. 
 - Lavet koden til rummene og committed det til GitHub. 
-- Lavet character klassen, trump klassen og player klassen, dette er også committed til GitHub. 
+- Lavet character klassen, trump klassen og player klassen, dette er også committed til GitHub.
+- Rasmus var syg.
 
 # Fredag
 
