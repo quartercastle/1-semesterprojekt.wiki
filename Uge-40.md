@@ -14,14 +14,23 @@
 - Planlæg fredag. 
 
 **Resume:**
--  
+- Skrev kommentarer til metoderne (javadoc) 
+- committed til GitHub. 
+- Skrevet til vejleder med hvad vi havde tænkt os at tale om. 
+- Lavet koden til rummene og committed det til GitHub. 
+- Lavet character klassen, trump klassen og player klassen, dette er også committed til GitHub. 
 
 # Fredag
 
 **Lokation:**
+- Kl. 10 i Grupperum på SDU. 
 
 **Forberedelse:**
+- Få gemt den nye kode. 
 
 **Dagsorden:**
+- Gennemgå mødet med vejleder. 
+- Kig på UML diagrammer til koden. 
+- Planlæg mandag. 
 
 **Resume:**
