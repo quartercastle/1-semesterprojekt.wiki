@@ -31,7 +31,10 @@
 
 **Dagsorden:**
 - Gennemgå mødet med vejleder. 
-- Kig på UML diagrammer til koden. 
+- Kig på UML diagrammer til koden. (Klasse diagram)
+- Gør visionsdokument mere specifikt. (Point system)
+- Tidsplan, milestones.
+- Raport grund struktur.
 - Planlæg mandag. 
 
 **Resume:**
