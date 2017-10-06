@@ -38,3 +38,9 @@
 - Planlæg mandag. 
 
 **Resume:**
+- Gennemgået mødet med vejlederen.
+- Vi har lavet klasse diagram (UML).
+- Vi har færdiggort visionsdokumentet.
+- Vi har lavet nogen delmål for fase 1 og sat en deadline.
+- Vi har lavet skelettet for rapporten. 
+- Vi har planlagt mandag. 
