@@ -43,4 +43,5 @@
 - Vi har færdiggort visionsdokumentet.
 - Vi har lavet nogen delmål for fase 1 og sat en deadline.
 - Vi har lavet skelettet for rapporten. 
+- Alle var tilstede. 
 - Vi har planlagt mandag. 
