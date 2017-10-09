@@ -15,6 +15,7 @@
 - Implementeret metoder og klasser fra diagrammet ved par-kodning.
 - Forberedt til vejledermøde, og sendt dagsorden.
 - Ændret dag og lokation fra Fredag til Torsdag denne uge.
+- Alle var tilstede.
 
 # Torsdag
 
