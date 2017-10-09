@@ -13,9 +13,10 @@
 
 **Resume:**
 
-# Fredag
+# Torsdag
 
 **Lokation:**
+- Mødes kl 8 ude foran bygning 44(den hvor projektrummet er i). 
 
 **Forberedelse:**
 
