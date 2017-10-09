@@ -12,6 +12,9 @@
 - Dagsorden til vejledermøde. 
 
 **Resume:**
+- Implementeret metoder og klasser fra diagrammet ved par-kodning.
+- Forberedt til vejledermøde, og sendt dagsorden.
+- Ændret dag og lokation fra Fredag til Torsdag denne uge.
 
 # Torsdag
 
@@ -19,7 +22,11 @@
 - Mødes kl 8 ude foran bygning 44(den hvor projektrummet er i). 
 
 **Forberedelse:**
+- Kig på pull request på Game-klassen.
 
 **Dagsorden:**
+- Gennemgå vejledermødet.
+- Par-kodning.
+- Kig på rapporten.
 
 **Resume:**
