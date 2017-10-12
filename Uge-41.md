@@ -31,3 +31,7 @@
 - Kig på rapporten.
 
 **Resume:**
+- Kort opsummering af vores mål for idag, og fordeling af programmeringsopgaver.
+- Kodning i par, og derefter en fælles gennemgang af de diverse løsninger fra hvert par.
+- Vi drak kaffe.
+- Alle var tilstede.
