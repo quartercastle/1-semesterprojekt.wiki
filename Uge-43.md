@@ -23,7 +23,7 @@
 # Onsdag
 
 **Lokation:**
-- Hjemme ved Frederik klokken 10
+- Kl 10, Østre Stationsvej 39A 1. 1
 
 **Forberedelse:**
 - Kig på pull request + kommentarer
