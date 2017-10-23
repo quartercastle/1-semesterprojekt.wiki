@@ -14,14 +14,22 @@
 - Næste duks = Viktoria.
 
 **Resume:**
+- Vi har implementeret dummy items og refraktureret nogle ting ved par-kodning.
+- Vi har lavet en metode, så man kan tabe spillet. 
+- Vi har opdateret velkomst beskeden.
+- Skrevet en mail til vejleder.
+- Alle var tilstede.
 
-# Fredag
+# Onsdag
 
 **Lokation:**
+- Hjemme ved Frederik klokken 10
 
 **Forberedelse:**
+- Kig på pull request + kommentarer
 
 **Dagsorden:**
-
+- Luk pull requests
+- Rapportskrivning
 
 **Resume:**
