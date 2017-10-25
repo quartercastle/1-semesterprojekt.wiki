@@ -33,3 +33,9 @@
 - Rapportskrivning
 
 **Resume:**
+- Vi fik lukket alle pull request 
+- Opdateret klassediagrammet
+- Vi fik skrevet om klasser og deres metoder i rapporten
+- Ændret lidt i visionsdokumentet
+- Omdøbt main package fra WorldOfZuul til MAGA
+- Kasper var syg
