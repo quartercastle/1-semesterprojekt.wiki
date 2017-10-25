@@ -39,3 +39,18 @@
 - Ændret lidt i visionsdokumentet
 - Omdøbt main package fra WorldOfZuul til MAGA
 - Kasper var syg
+
+# Fredag
+
+**Lokation:**
+- Klokken 10 i projektrummet
+
+**Forberedelse:**
+- Brainstorm over pointsystem
+
+**Dagsorden:**
+- Skal have lavet et pointsystem
+- Interaktion med kokken
+- Trump skal spise bøffen
+
+**Resume:**
