@@ -52,5 +52,6 @@
 - Skal have lavet et pointsystem
 - Interaktion med kokken
 - Trump skal spise bøffen
+- 🍻 🍸
 
 **Resume:**
