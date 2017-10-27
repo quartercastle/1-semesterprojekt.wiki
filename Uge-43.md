@@ -55,3 +55,9 @@
 - 🍻 🍸
 
 **Resume:**
+- Lavet et pointsystem
+- Playeren kan tale med kokken
+- Trump kan spise bøffen
+- Vi kan vinde spillet
+- Kode delen til første fase er færdigt
+- Næste duks = Kasper
