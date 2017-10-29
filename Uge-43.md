@@ -60,4 +60,5 @@
 - Trump kan spise bøffen
 - Vi kan vinde spillet
 - Kode delen til første fase er færdigt
+- Alle var tilstede
 - Næste duks = Kasper
