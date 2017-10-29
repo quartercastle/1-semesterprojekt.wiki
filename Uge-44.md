@@ -7,7 +7,7 @@
 - Find på flere dummy items
 
 **Dagsorden:**
-- Skriv til vejleder omkring vejlednings møde kan flyttes til fredag? 
+- Skriv til vejleder omkring vejledningsmøde kan flyttes til fredag? 
 - Opdater klassediagrammet
 - Rapportskrivning
 
