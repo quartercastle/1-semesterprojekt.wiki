@@ -30,3 +30,7 @@
 - Fase 2
 
 **Resume:**
+- Rasmus var syg
+- Snakkede om hvad vi manglede ifht. fase 2
+- Implementerede at kokken snakkede med spilleren
+- Implementerede en bonus tid når man får steaken
