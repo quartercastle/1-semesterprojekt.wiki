@@ -1,0 +1,2 @@
+# Note til game-klassen 
+Vi har valgt at beholde talk metoden, til trods for at vi har implementeret interact metoden. Det har vi valgt at gøre i tilfælde af at man ved et uheld vælger at sige nej til steaken, og derfor har muligheden for at snakke med kokken igen. 
