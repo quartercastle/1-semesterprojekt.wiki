@@ -12,13 +12,20 @@
 - Evt. kigge på UI
 
 **Resume:**
+Vi har fået kigget på save-funktionen, og på highscoren. Vi har fået gratis kaffe. 
+Alle er mødt op. 
 
 # Fredag
 
 **Lokation:**
+- Klokken 10 i projekt rum
 
 **Forberedelse:**
+- Kig på filhåndtering i java
 
 **Dagsorden:**
+- Færdiggjort highscore
+- Færdiggjort save-game/load-game
+- Hvis tid er, kigge koden igennem og rette småfejl (Skrive manglende javadoc)
 
 **Resume:**
