@@ -10,7 +10,7 @@
 **Dagsorden:**
 - GUI interface
 - Taktikmøde omkring rapporten
-- KASPER ER DUKS! 
+- **KASPER ER DUKS! **
 
 **Resume:**
 
