@@ -29,3 +29,4 @@ Alle er mødt op.
 - Hvis tid er, kigge koden igennem og rette småfejl (Skrive manglende javadoc)
 
 **Resume:**
+Vi har fået færdiggjort highscore samt save- og load-game. Der mangler dog små rettelser. 
