@@ -14,18 +14,20 @@
 
 **Resume:**
 - Mikkel var syg
+- Vi arbejdede på GUI
 
 
 # Fredag
 
 **Lokation:**
+- Klokken 10 i projekt rum
 
 
 **Forberedelse:**
 
 
 **Dagsorden:**
-
+- Mere GUI
 
 **Resume:**
 
