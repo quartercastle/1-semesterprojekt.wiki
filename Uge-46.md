@@ -13,6 +13,7 @@
 - __KASPER ER DUKS!__
 
 **Resume:**
+- Mikkel var syg
 
 
 # Fredag
