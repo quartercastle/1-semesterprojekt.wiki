@@ -28,6 +28,7 @@
 
 **Dagsorden:**
 - Mere GUI
+- Taktikmøde omkring rapporten
 
 **Resume:**
 
