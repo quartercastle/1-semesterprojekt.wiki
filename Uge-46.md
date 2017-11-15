@@ -27,6 +27,7 @@
 
 
 **Dagsorden:**
+- Lag deling
 - Mere GUI
 - Taktikmøde omkring rapporten
 
