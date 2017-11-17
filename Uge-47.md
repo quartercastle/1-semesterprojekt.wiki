@@ -4,7 +4,7 @@
 - Kl 8 i projektrummet på SDU 
 
 **Forberedelse:**
-- 
+- Kigge på lagdeling og gui 
 
 **Dagsorden:**
 - 
