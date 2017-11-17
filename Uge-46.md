@@ -32,7 +32,7 @@
 - Taktikmøde omkring rapporten
 
 **Resume:**
-Rapportskrivning:
+- Rapportskrivning:
 - Viktoria: Arbejdsprocessen.
 - Mikkel: Implemeteringbeskrivelse. 
 - Lord Rallebabz: Brugermanual. 
