@@ -45,3 +45,4 @@
 - Rapportskrivningens arbejdsfordeling er delt ud som kan ses ved ovenstående punkter. 
 - Kasper var syg
 - Skrevet til vejleder 
+- Anders er duks 
