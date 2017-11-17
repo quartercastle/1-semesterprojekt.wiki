@@ -32,4 +32,10 @@
 - Taktikmøde omkring rapporten
 
 **Resume:**
-
+Rapportskrivning:
+- Viktoria: Arbejdsprocessen.
+- Mikkel: Implemeteringbeskrivelse. 
+- Lord Rallebabz: Brugermanual. 
+- Anders: Klasser og metoder(fase 2).
+- Kasper: Beskrivelse af brugergrænseflade. 
+- Frederik: Kendte fejl og bugs
