@@ -39,3 +39,9 @@
 - Anders: Klasser og metoder(fase 2).
 - Kasper: Beskrivelse af brugergrænseflade. 
 - Frederik: Kendte fejl og bugs
+
+- Vi har fået gui til at virke lidt (player og trump kan bevæge sig) 
+- Der er blevet begyndt på arkitektur (delt op i lag) 
+- Rapportskrivningens arbejdsfordeling er delt ud som kan ses ved ovenstående punkter. 
+- Kasper var syg
+- Skrevet til vejleder 
