@@ -32,13 +32,23 @@
 - Arbejd på rapporten  
 
 **Resume:**
+- Kigget på issues og tilføjet nye.
+- Lavet en higschore-button.
+- Ændret mere på GUI.
+- Frederik var syg, og Kasper sov over sig (arbejdede hjemmefra).
 
 # Fredag
 
 **Lokation:**
+- Projektrummet, Kl: 10:00
 
 **Forberedelse:**
+- Kig de nye ændringer igennem.
+- Evt. kig på rapport-uddelingerne.
 
 **Dagsorden:**
+- Kigge på PR.
+- Kigge på issues. 
+- Kigge på rapport.
 
 **Resume:**
