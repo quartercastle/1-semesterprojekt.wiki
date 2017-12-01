@@ -52,3 +52,8 @@
 - Kigge på rapport.
 
 **Resume:**
+- Vi har Merge PR
+- Lukket issues
+- Rasmus var syg
+- Spillet stickman golf ⛳️ 
+- Øl i fredagsbaren 🍺 
