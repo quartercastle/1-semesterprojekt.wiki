@@ -55,5 +55,5 @@
 - Vi har Merge PR
 - Lukket issues
 - Rasmus var syg
-- Spillet stickman golf ⛳️ 
+- Stickmangolf ⛳️ 
 - Øl i fredagsbaren 🍺 
