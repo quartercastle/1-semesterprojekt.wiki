@@ -1,6 +1,7 @@
 # Fredag
 
-**Lokation: KL 10, SDU grupperum**
+**Lokation:**
+- KL 10, SDU grupperum
 
 **Forberedelse:**
 - Arbejd på uddelegeret rapport emne
