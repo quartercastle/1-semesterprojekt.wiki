@@ -9,6 +9,6 @@
 **Dagsorden:**
 - Kig på tilbageværende issues og pr's.
 - Kig på UML Diagram
-- Skrivning rapport
+- Rapport skrivning
 
 **Resume:**
