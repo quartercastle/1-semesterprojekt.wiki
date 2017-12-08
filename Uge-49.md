@@ -12,3 +12,6 @@
 - Rapport skrivning
 
 **Resume:**
+- Vi fixet de sidste kendte issues.
+- Vi har lavet UML diagrammer for vores 3 lag.
+- Vi har kigget på vores rapport afsnit
