@@ -2,14 +2,15 @@
 
 **Lokation:**
 
-- kl 10, ved Rasmus eller Anders
+- kl 10 Anders
 
 **Forberedelse:**
 - Rapport afsnit
 
 **Dagsorden:**
-- Gennemgå afsnit 2 af rapport
+- Færdiggør og gennemgå afsnit 2 af rapport
 - Uddeleger afsnit 3 af rapport
+- Skriv til vejleder
 
 **Resume:**
 
