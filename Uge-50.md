@@ -30,9 +30,21 @@
 
 **Resume:**
 
+# Torsdag
+
+**Lokation:**
+- Rasmus kl 10
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Resume:**
+
 # Fredag
 
 **Lokation:**
+- Frederik kl 10
 
 **Forberedelse:**
 
