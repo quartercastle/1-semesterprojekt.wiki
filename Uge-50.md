@@ -15,6 +15,20 @@
 **Resume:**
 - Kasper var til fødselsdag.
 
+# Onsdag
+
+**Lokation:**
+- SDU grupperum kl 10
+
+**Forberedelse:**
+- Forbered uddelegeret afsnit
+
+**Dagsorden:**
+- Færdiggør afsnit 2
+- Gennemgå og færdiggør afsnit 3
+- Møde med vejleder
+
+**Resume:**
 
 # Fredag
 
