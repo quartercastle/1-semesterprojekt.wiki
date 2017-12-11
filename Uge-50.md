@@ -14,6 +14,9 @@
 
 **Resume:**
 - Kasper var til fødselsdag.
+- Sammensat vores forskellige afsnit og rettet dem til.
+- Uddelegeret afsnit 3
+- Skrevet til vejlederen
 
 # Onsdag
 
@@ -38,6 +41,8 @@
 **Forberedelse:**
 
 **Dagsorden:**
+- Færdiggør afsnit 3
+- Lav konklusion, perspektivering
 
 **Resume:**
 
