@@ -42,7 +42,7 @@
 
 **Dagsorden:**
 - Færdiggør afsnit 3
-- Lav konklusion, perspektivering
+- Lav konklusion, perspektivering, indledning og resten.
 
 **Resume:**
 
