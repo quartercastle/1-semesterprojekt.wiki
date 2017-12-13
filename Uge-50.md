@@ -36,15 +36,23 @@
 # Torsdag
 
 **Lokation:**
-- Rasmus kl 10
+- Rasmus kl 12
 
 **Forberedelse:**
+- Tjek skrivevejledning!!!
+- Anders skriver abstract
+- Kasper færdiggør perspektivering 
+- Mikkel skriver forord
+- Frederik skriver konklusion
+- Viktoria skriver indledning
+- Rasmus retter alt 
 
 **Dagsorden:**
 - Færdiggør afsnit 3
 - Lav konklusion, perspektivering, indledning og resten.
 
 **Resume:**
+- Afsnit 3 blev færdiggjort 
 
 # Fredag
 
