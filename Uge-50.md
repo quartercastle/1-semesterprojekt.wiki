@@ -60,7 +60,8 @@
 - Frederik kl 10
 
 **Forberedelse:**
-
+- drik bajer
 **Dagsorden:**
-
+- drik bajer
 **Resume:**
+- drak bajer
