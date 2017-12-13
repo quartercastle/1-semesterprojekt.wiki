@@ -61,7 +61,9 @@
 
 **Forberedelse:**
 - drik bajer
+
 **Dagsorden:**
 - drik bajer
+
 **Resume:**
 - drak bajer
