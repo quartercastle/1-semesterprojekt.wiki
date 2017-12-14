@@ -72,6 +72,7 @@
 
 **Dagsorden:**
 - Færdiggør lortet 
+- Udfyld det der skema med rapporttjek 
 - drik bajer
 
 **Resume:**
