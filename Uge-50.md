@@ -53,6 +53,8 @@
 
 **Resume:**
 - Afsnit 3 blev færdiggjort 
+- Skrevet afsnittene færdige
+- Rettet lidt
 
 # Fredag
 
@@ -60,9 +62,16 @@
 - Frederik kl 10
 
 **Forberedelse:**
+- Alle læser rapporten igennem
+- Viktoria retter stavefejl
+- Anders tjekker referencer (billeder) 
+- Mikkel retter tabel referencer også i læsevejledning 
+- Rasmus retter indryk
+- Kasper og Frederik tager kilde referencer 
 - drik bajer
 
 **Dagsorden:**
+- Færdiggør lortet 
 - drik bajer
 
 **Resume:**
