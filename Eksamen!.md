@@ -1,7 +1,7 @@
 # Onsdag
 
 **Lokation:**
-- Mikkel eller Frederik, 
+- Mikkel eller Frederik. Aftales på Facebook-gruppen.
 
 **Forberedelse:**
 - Skrive spørgsmål til uddeleregede pakker og klasser. Spørgsmålene skal være til alt der kan komme under eksamen.
