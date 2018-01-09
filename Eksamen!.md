@@ -10,7 +10,7 @@
 - Rasmus: command, acq
 - Anders: environment, data
 - Viktoria: highscore, views
-- Frederik: Item, Util, gui og GUIFacade
+- Frederik: item, util, gui og GUIFacade
 - Kasper: Game og GameFacade
 
 **Dagsorden:**
