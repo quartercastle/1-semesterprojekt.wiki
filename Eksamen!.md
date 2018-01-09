@@ -4,7 +4,14 @@
 - Mikkel eller Frederik, 
 
 **Forberedelse:**
-- Skrive spørgsmål til uddelereget klasser. Spørgsmålene skal være til alt der kan komme under eksamen.
+- Skrive spørgsmål til uddeleregede pakker og klasser. Spørgsmålene skal være til alt der kan komme under eksamen.
+- Uddeling: 
+- Mikkel: character, controllers
+- Rasmus: command, acq
+- Anders: environment, data
+- Viktoria: highscore, views
+- Frederik: Item, Util, gui og GUIFacade
+- Kasper: Game og GameFacade
 
 **Dagsorden:**
 - Gennemgå spørgsmål
