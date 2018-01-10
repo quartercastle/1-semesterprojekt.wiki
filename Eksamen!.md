@@ -19,4 +19,30 @@ Formålet er at kunne forklare så meget som muligt fra koden.
 - Snakke gruppepræsentation
 
 **Resume:**
+Gennemgået spørgsmål og skrevet svar til spørgsmål. 
+Skrevet pointers til fællespræsentationen. 
+Uddelt emner til individuel fremlæggelse. 
 
+#Torsdag
+
+**Lokation:**
+- Anders 
+
+**Forberedelse:**
+- Skrive "manuskript" til fællespræsentation. 
+- Forberede individuel præsentation.
+- Finde det man har sværest ved at forstå i koden.
+
+Individuel uddeling: 
+- Frederik: Abstraktion
+- Anders: Indkapsling
+- Rasmus: XML
+- Viktoria: Arv
+- Kasper: Polymorfi
+- Mikkel: Lagdeling
+
+**Dagsorden:**
+- Fremlæggelser: Både gruppe og individuel
+- Tale om det sværeste emne i koden (Personlig holdning)
+
+**Resumé:**
