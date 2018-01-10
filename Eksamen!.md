@@ -26,7 +26,7 @@ Uddelt emner til individuel fremlæggelse.
 #Torsdag
 
 **Lokation:**
-- Anders 
+- Anders 9.30 - Nyvangsvej 19B 1. th.
 
 **Forberedelse:**
 - Skrive "manuskript" til fællespræsentation. 
