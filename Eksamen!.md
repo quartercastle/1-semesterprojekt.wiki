@@ -33,7 +33,7 @@ Uddelt emner til individuel fremlæggelse.
 - Forberede individuel præsentation.
 - Finde det man har sværest ved at forstå i koden.
 
-Individuel uddeling: 
+**Individuel uddeling:**
 - Frederik: Abstraktion
 - Anders: Indkapsling
 - Rasmus: XML
