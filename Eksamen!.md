@@ -23,7 +23,7 @@ Gennemgået spørgsmål og skrevet svar til spørgsmål.
 Skrevet pointers til fællespræsentationen. 
 Uddelt emner til individuel fremlæggelse. 
 
-#Torsdag
+# Torsdag
 
 **Lokation:**
 - Anders 9.30 - Nyvangsvej 19B 1. th.
